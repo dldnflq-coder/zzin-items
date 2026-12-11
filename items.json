@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
       "order": 1,
@@ -42,6 +42,26 @@
       "badge": "12/13 마감",
       "badgeHot": true,
       "url": "https://link.coupang.com/a/joDUSczbm8"
+    },
+    {
+      "order": 3,
+      "name": "다향오리 1등급 훈제오리 슬라이스",
+      "category": "식품·집밥",
+      "tags": [
+        "훈제오리",
+        "오리슬라이스",
+        "로켓프레시",
+        "집밥",
+        "자취요리",
+        "안주"
+      ],
+      "feature": "로켓프레시 · 500g 1개 · 12/12 오전 8시 골드박스 역대 최저가",
+      "caution": "구우면 기름이 좀 나와서 키친타올로 한 번 닦아주고 먹어야 함 — 중량 옵션과 최종 가격 확인.",
+      "price": "13,000원",
+      "priceNote": "오늘 골드박스 특가(역대 최저가 표기)",
+      "badge": "오늘 핫딜",
+      "badgeHot": true,
+      "url": "https://link.coupang.com/a/jplfte6o9Y"
     }
   ]
 }
